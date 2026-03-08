@@ -1,0 +1,14 @@
+/venv
+/db.sqlite3
+/fuel-prices-for-be-assessment.csv
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+local_settings.py
+db.sqlite3-journal
+.vscode/
+.idea/
+*.log
+staticfiles/
+media/
